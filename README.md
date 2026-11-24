@@ -19,6 +19,8 @@ Written in **Lua** for the **LÖVE** game engine (version 11.5), so the same cod
 
 ## Playing
 
+Step-by-step instructions, including keeping the game in the Dock and adding it to Steam, are in [HOW TO PLAY.md](HOW%20TO%20PLAY.md).
+
 **Mac:** open `Hearthfire Chronicle.app`. It runs on Apple Silicon and Intel Macs. The first time, if macOS says it can't check the app, right-click it and choose **Open**.
 
 **Windows:** unzip `Hearthfire Chronicle for Windows.zip`, open the `Hearthfire Chronicle` folder and run `Hearthfire Chronicle.exe`. Keep the DLL files next to it. If Windows SmartScreen warns about an unknown app, choose **More info**, then **Run anyway**.
